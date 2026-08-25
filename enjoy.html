@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#1a0a2e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Enjoy Dance Studio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:linear-gradient(135deg,#0f0518 0%,#1a0a2e 50%,#2d1b4e 100%);color:#fff;min-height:100vh;line-height:1.6}
+.hero{text-align:center;padding:80px 20px 40px}
+.hero h1{font-size:2.8rem;font-weight:900;line-height:1.1;margin-bottom:10px}
+.hero h1 span{background:linear-gradient(135deg,#ff6b9d,#f8b500);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{opacity:.8;font-size:1.1rem;margin-bottom:8px}
+.address{opacity:.7;margin-bottom:25px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{padding:14px 28px;border-radius:50px;font-size:1rem;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:.3s}
+.btn-call{background:linear-gradient(135deg,#ff6b9d,#c44569);color:#fff;box-shadow:0 10px 30px rgba(255,107,157,.3)}
+.btn-tg{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.15);backdrop-filter:blur(10px)}
+.btn-call:active{transform:scale(.95)}
+.btn-tg:active{transform:scale(.95)}
+section{padding:40px 20px;max-width:600px;margin:0 auto}
+.sec-title{font-size:1.8rem;font-weight:800;text-align:center;margin-bottom:8px}
+.sec-title span{background:linear-gradient(135deg,#ff6b9d,#f8b500);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.sec-sub{text-align:center;opacity:.7;margin-bottom:25px;font-size:.95rem}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:20px;margin-bottom:12px;transition:.3s}
+.card:active{transform:scale(.98);background:rgba(255,255,255,.1)}
+.card h3{font-size:1.1rem;margin-bottom:6px}
+.card p{opacity:.8;font-size:.9rem}
+.tag{display:inline-block;padding:4px 12px;background:rgba(255,107,157,.15);color:#ff6b9d;border-radius:50px;font-size:.75rem;margin-bottom:8px;font-weight:600}
+.contact-card{display:block;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:20px;text-align:center;text-decoration:none;color:#fff;margin-bottom:12px;transition:.3s}
+.contact-card:active{transform:scale(.98);border-color:#ff6b9d}
+.contact-icon{font-size:2.5rem;margin-bottom:8px}
+.contact-card h3{font-size:1.1rem;margin-bottom:4px}
+.contact-card p{opacity:.7;font-size:.9rem}
+.contact-val{font-size:1.1rem;font-weight:700;background:linear-gradient(135deg,#ff6b9d,#f8b500);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-top:6px}
+footer{text-align:center;padding:30px 20px;opacity:.6;font-size:.85rem}
+.badge{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:50px;font-size:.8rem;margin-bottom:20px}
+.dot{width:8px;height:8px;background:#4ade80;border-radius:50%;animation:p 2s infinite}
+@keyframes p{0%,100%{opacity:1}50%{opacity:.4}}
+.tabs{display:flex;gap:10px;justify-content:center;margin-bottom:20px}
+.tab{padding:10px 20px;border-radius:50px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.06);color:#fff;font-weight:600;cursor:pointer;transition:.3s}
+.tab.active{background:linear-gradient(135deg,#ff6b9d,#c44569);border-color:transparent}
+.tab-content{display:none}
+.tab-content.active{display:block;animation:f .4s ease}@keyframes f{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="badge"><span class="dot"></span>Набор открыт</div>
+  <h1>Танцуй с<br><span>удовольствием</span></h1>
+  <p>Студия танцев для взрослых и детей</p>
+  <p class="address">📍 ул. Жмайлова, 4г</p>
+  <div class="btns">
+    <a href="tel:+79054268374" class="btn btn-call">📞 Позвонить</a>
+    <a href="https://t.me/enjoydancestudio" class="btn btn-tg">✈️ Telegram</a>
+  </div>
+</div>
+
+<section>
+  <h2 class="sec-title">Почему <span>мы</span>?</h2>
+  <p class="sec-sub">Танцевальная студия, где каждый найдёт своё направление</p>
+  <div class="card"><h3>💃 Для всех уровней</h3><p>Занятия для начинающих и продвинутых. Никаких ограничений — только ваше желание!</p></div>
+  <div class="card"><h3>👨‍🏫 Опытные педагоги</h3><p>Профессиональные хореографы с индивидуальным подходом к каждому.</p></div>
+  <div class="card"><h3>🎵 Разнообразие стилей</h3><p>От классики до современных направлений. Пробуйте разные стили!</p></div>
+  <div class="card"><h3>👶 Взрослые и дети</h3><p>Отдельные группы для взрослых и детей разных возрастов.</p></div>
+</section>
+
+<section>
+  <h2 class="sec-title">Наши <span>направления</span></h2>
+  <p class="sec-sub">Выбери свой стиль</p>
+  <div class="tabs">
+    <button class="tab active" onclick="sw('a')">Взрослые</button>
+    <button class="tab" onclick="sw('k')">Дети</button>
+  </div>
+  <div id="a" class="tab-content active">
+    <div class="card"><span class="tag">Фитнес</span><h3>Stretching</h3><p>Развитие гибкости и растяжка мышц.</p></div>
+    <div class="card"><span class="tag">Сила</span><h3>Pole Dance</h3><p>Танец на пилоне — грация, сила и пластика.</p></div>
+    <div class="card"><span class="tag">Энергия</span><h3>Twerk</h3><p>Динамичное и зажигательное направление.</p></div>
+    <div class="card"><span class="tag">Пластика</span><h3>High Heels</h3><p>Танец на каблуках — женственность и уверенность.</p></div>
+    <div class="card"><span class="tag">Хореография</span><h3>Jazz-Funk</h3><p>Современная хореография. Ярко и экспрессивно!</p></div>
+    <div class="card"><span class="tag">База</span><h3>Lady Style</h3><p>Женская техника и стиль в парных танцах.</p></div>
+  </div>
+  <div id="k" class="tab-content">
+    <div class="card"><span class="tag">4-6 лет</span><h3>Ритмика и танец</h3><p>Развитие чувства ритма и координации.</p></div>
+    <div class="card"><span class="tag">7-10 лет</span><h3>Современная хореография</h3><p>Базовые элементы хип-хопа и джаза.</p></div>
+    <div class="card"><span class="tag">11-14 лет</span><h3>Teens Dance</h3><p>Хип-хоп, K-pop, джаз-фанк для подростков.</p></div>
+    <div class="card"><span class="tag">Все возраста</span><h3>Классический танец</h3><p>Балетная основа для правильной постановки тела.</p></div>
+    <div class="card"><span class="tag">7+ лет</span><h3>Акробатика</h3><p>Развитие силы, гибкости и координации.</p></div>
+    <div class="card"><span class="tag">Группы</span><h3>Танцевальные коллективы</h3><p>Участие в концертах и соревнованиях.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2 class="sec-title">Расписание <span>занятий</span></h2>
+  <p class="sec-sub">Актуальное расписание</p>
+  <div class="card"><h3>📅 Понедельник</h3><p><strong>10:00</strong> — Stretching (взрослые)<br><strong>17:00</strong> — Ритмика (4-6 лет)<br><strong>18:30</strong> — Twerk (взрослые)<br><strong>20:00</strong> — Lady Style (взрослые)</p></div>
+  <div class="card"><h3>📅 Среда</h3><p><strong>10:00</strong> — Pole Dance начинающие<br><strong>17:00</strong> — Современная хореография (7-10 лет)<br><strong>18:30</strong> — High Heels (взрослые)<br><strong>20:00</strong> — Pole Dance продолжающие</p></div>
+  <div class="card"><h3>📅 Пятница</h3><p><strong>10:00</strong> — Stretching (взрослые)<br><strong>17:00</strong> — Teens Dance (11-14 лет)<br><strong>18:30</strong> — Jazz-Funk (взрослые)<br><strong>20:00</strong> — Twerk (взрослые)</p></div>
+  <p style="text-align:center;opacity:.7;margin-top:15px;font-size:.9rem">💡 Точное расписание уточняйте у администратора</p>
+</section>
+
+<section>
+  <h2 class="sec-title">Свяжитесь <span>с нами</span></h2>
+  <p class="sec-sub">Запишись на пробное занятие</p>
+  <a href="tel:+79054268374" class="contact-card"><div class="contact-icon">📞</div><h3>Позвонить</h3><p>Быстрый способ записаться</p><div class="contact-val">+7 (905) 426-83-74</div></a>
+  <a href="https://t.me/enjoydancestudio" class="contact-card"><div class="contact-icon">✈️</div><h3>Telegram</h3><p>Напишите нам</p><div class="contact-val">@enjoydancestudio</div></a>
+  <a href="https://www.instagram.com/enjoyrnd.fit" class="contact-card"><div class="contact-icon">📸</div><h3>Instagram — Взрослые</h3><p>Фото и видео занятий</p><div class="contact-val">@enjoyrnd.fit</div></a>
+  <a href="https://www.instagram.com/enjoyrnd" class="contact-card"><div class="contact-icon">🧸</div><h3>Instagram — Дети</h3><p>Детские группы</p><div class="contact-val">@enjoyrnd</div></a>
+  <div class="card" style="text-align:center;margin-top:10px"><div style="font-size:2rem;margin-bottom:8px">🗺️</div><p><strong>ул. Жмайлова, 4г</strong><br>Западный округ, Ростов-на-Дону</p><p style="margin-top:8px"><a href="https://yandex.ru/maps/?text=ул.+Жмайлова,+4г,+Ростов-на-Дону" style="color:#ff6b9d;text-decoration:none;font-weight:600">Открыть в Яндекс.Картах →</a></p></div>
+</section>
+
+<footer><div style="font-size:1.2rem;font-weight:800;background:linear-gradient(135deg,#ff6b9d,#f8b500);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px">ENJOY DANCE STUDIO</div><p>Танцуй с удовольствием! © 2026</p><p style="margin-top:4px;font-size:.8rem">ул. Жмайлова, 4г | Ростов-на-Дону</p></footer>
+
+<script>
+function sw(t){document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));document.querySelectorAll('.tab-content').forEach(c=>c.classList.remove('active'));event.target.classList.add('active');document.getElementById(t).classList.add('active')}
+</script>
+
+</body>
+</html>
